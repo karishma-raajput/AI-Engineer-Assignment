@@ -171,13 +171,13 @@ the index search.
 
 ## AI tools disclosure
 
-I used an AI assistant (Claude) while building this project: for help with
-code, debugging, explaining concepts, and for writing some sample texts and
-drafts of the documentation. I made the design decisions, built and labelled
-the dataset, ran the pipeline, and wrote up the evaluation, and I can explain
+I used an AI assistant (Chatgpt) while building this project: for help with
+debugging the code, and for writing some sample texts and
+drafts of the documentation. I made the design decisions, code writing, built and labelled
+the dataset, ran the pipeline . also to write the README, and wrote up the evaluation, and I can explain
 the code. The files generated with an LLM on purpose are D3 and the
 boilerplate answers (D4-D6, p4, p5). They are marked `ai_generated: true` in
-`dataset_manifest.json`.
+`dataset_manifest.json`. also the Evaluation,md i write it by my own.
 
 ## Folder layout
 
