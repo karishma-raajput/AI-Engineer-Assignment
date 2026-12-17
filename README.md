@@ -17,6 +17,7 @@ pip install -r requirements.txt
 python run_integrity_check.py --input_dir ./sample_submissions --output_dir ./reports
 ```
 
+NOTE : On Windows, if `python` is not found, use `py` instead (for example `py -m venv venv`).
 The last line is the single command that runs everything. On the first run it
 downloads three small models (Whisper base, all-MiniLM-L6-v2, distilgpt2).
 ffmpeg comes bundled through `imageio-ffmpeg`, so nothing else needs to be
