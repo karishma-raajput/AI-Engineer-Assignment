@@ -1,0 +1,45 @@
+What is customer churn?
+Customer churn is the number of existing customers lost, for any reason at all, over a given period of time. It provides companies with an understanding of customer satisfaction and customer loyalty, and can identify potential changes in a company’s bottom line.
+
+It is an especially important metric for software-as-a-service (SaaS) businesses, many of which depend on monthly recurring revenues from subscriptions. They need to know whether customers are churning—or might be churning in the future—as that will have an immediate impact on their bottom line.
+
+Customer churn, or customer attrition, is on the opposite of customer retention, which relates to companies maintaining their customer relationships. Minimizing customer churn should be a key component of any customer engagement strategy, which relates to all interactions a customer has with a business or brand, whether online or in store.
+
+Prioritizing customer engagement, especially formulating a robust customer retention strategy, is an important protection against customer churn.
+
+Companies should measure customer churn rates on a frequent basis, so they understand whether they are at risk for revenue loss.
+How customer churn affects companies
+Eliminating churn is an important task given how high customer acquisition costs can be. According to McKinsey1, replacing the value of one lost customer can require the acquisition of three new customers. So companies should do whatever they can to reduce churn and retain those customers.
+
+Churn affects B2B and B2C businesses slightly differently. There tends to be a higher churn rate in B2C businesses than B2B for a couple of reasons.
+
+First, B2C customers do not need to get approval from a boss to start or finish a subscription, so they are more likely to impulse buy and impulse quit. Second, subscriptions are also likely to be cheaper, which means it’s easier to leave one service and start another.
+
+On the other hand, B2B churn is often more impactful for those businesses.
+
+Modern B2B companies either sell products or services. The former is often a one-time fee for an individual product. For those who sell software-as-a-service solutions, that is, SaaS companies, they can charge customers multiple times during the year for access to the service. The latter depends on their customers (subscribers) paying a monthly recurring revenue.
+
+B2B businesses likely have fewer potential customers, or a more stringent sales pipeline. That’s because B2B businesses serve a specific set of customers, whereas most consumers need certain B2C products regularly (for example, groceries, household goods, bank services).
+
+As such, customer churn has a greater impact on B2B businesses, especially if they provide products or services at a high price tag to a more select group of customers.
+
+Increased churn can demoralize executives and employees, creating worry about their jobs and the vitality of the company. Because new customer acquisition is often time-consuming and expensive, it can distract companies from focusing on serving their existing customers, thus creating a cyclical effect.
+
+That is one example of how losing customers can create exponential or cyclical churn. Another is by word of mouth. If one customer talks to other customers about how unsatisfied they were with a company’s products that might lead to more cancellations creating even greater churn.
+Customer churn types
+There are two major types of customer churn: voluntary and involuntary.
+
+Voluntary churn
+This relates to customers’ change in preference. Examples of voluntary churn include customers choosing to no longer use a product in that category, switching to a competitors’ product, reaction to price increases or bad customer experience.
+
+Involuntary churn
+This relates to issues often beyond a customer’s control, such as a company no longer offering that product or service, technical or payment issues, and natural disasters. There can also be an unforeseen reason why a customer can no longer use a service. Examples include a company no longer paying for an individual to use a service or a change in occupation renders that product or service no longer valuable.
+
+Calculating customer churn
+Churn rate
+Monthly recurring revenue
+Revenue churn rate
+Churn rate
+Companies can measure the customer churn rate by dividing the total number of customers that left the company in a specific time frame from the total customers a company acquired. This number is then multiplied by 100 over a specific period of time.
+
+Companies should benchmark customer churn figures, like other customer experience metrics, so they can identify potential issues. To calculate churn rate, companies can choose between given time periods, such as calculating the weekly, monthly or annual churn rate. A monthly churn rate might be good for SaaS companies with monthly recurring revenue (MRR) that need to understand their monthly rates.

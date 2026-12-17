@@ -1,0 +1,20 @@
+An electric vehicle battery (also known as a traction battery) is a rechargeable battery used to power the electric motors of a battery electric vehicle (BEV) or hybrid electric vehicle (HEV).
+
+They are typically lithium-ion batteries that are designed for high power-to-weight ratio and energy density. Compared to liquid fuels, most current battery technologies have much lower specific energy. This increases the weight of vehicles or reduces their range.
+
+Li-NMC batteries using lithium nickel manganese cobalt oxides are the most common in EV. The lithium iron phosphate battery (LFP) is on the rise, reaching 41% global market share by capacity for BEVs in 2023.[1]: 85  LFP batteries are heavier but cheaper and more sustainable. However, some commercial passenger car manufacturers are now beginning to use a sodium-ion battery completely avoiding the need for critical minerals.[2]
+
+The battery makes up a significant portion of the cost and environmental impact of an electric vehicle. Growth in the industry has generated interest in securing ethical battery supply chains, which has become an important geopolitical issue. Reduction of use of mined cobalt, which is also required in fossil fuel refining, has been a major goal of research. A number of new chemistries compete to displace Li-NMC with (see solid-state battery) performance above 800Wh/kg in laboratory testing.
+
+In 2019, the cost of electric vehicle batteries was said to have fallen 87% on a per kilowatt-hour basis.[3]
+
+Demand for EVBs exceeded 750 GWh in 2023.[1] EVBs have much higher capacities than automotive batteries used for starting, lighting, and ignition (SLI) in combustion cars. The battery capacity of available EV models reached from 21 to 123 kWh in 2023 with an average of 80 kWh.[4][5]
+
+Electric vehicle battery types
+A man cutting open a lithium-ion battery for use in an electric vehicle.
+See also: Comparison of commercial battery types
+As of 2024, the lithium-ion battery (LIB) with the variants Li-NMC, LFP and Li-NCA dominates the BEV market. The combined global production capacity in 2023 reached almost 2000 GWh with 772 GWh used for EVs in 2023. Most production is based in China where capacities increased by 45% that year.[1]: 17  With their high energy density and long cycle life, lithium-ion batteries have become the leading battery type for use in EVs. They were initially developed and commercialized for use in laptops and consumer electronics. Recent EVs are using new variations on lithium-ion chemistry that sacrifice specific energy and specific power to provide fire resistance, environmental friendliness, rapid charging and longer lifespans. These variants have been shown to have a much longer lifetime. For example, lithium-ion cells containing single wall carbon nanotubes (SWCNTs) show increased mechanical strength, suppressing degradation and leading to a longer battery lifetime.
+Lithium nickel manganese cobalt oxides offer high performance and have become the global standard in BEV production since the 2010s. On the other hand, the exploitation of the required minerals causes environmental problems. The downside of traditional NMC batteries includes sensitivity to temperature, low temperature power performance, and performance degradation with age.[25] Due to the volatility of organic electrolytes, the presence of highly oxidized metal oxides, and the thermal instability of the anode SEI layer, traditional lithium-ion batteries pose a fire safety risk if punctured or charged improperly. Early cells did not accept or supply charge when extremely cold. Heaters can be used in some climates to warm them.
+
+Lithium iron phosphate (LFP)
+The Lithium iron phosphate battery has a shorter range but is cheaper, safer and more sustainable than the NMC battery.[26] It does not require the critical minerals manganese and cobalt. Since 2023, LFP has become the leading technology in China while the market share in Europe and North America remains lower than 10%.[1]: 86  LFP is the dominant type in grid energy storage.

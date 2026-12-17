@@ -1,0 +1,15 @@
+{
+  "document_id": "D3_ai_generated.docx",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 50.8
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "AI-content estimate 50.8% (heuristic, noisy on short or formal text; supporting signal only)."
+}

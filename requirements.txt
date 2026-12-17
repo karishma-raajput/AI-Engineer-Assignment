@@ -1,0 +1,7 @@
+pymupdf
+python-docx
+faster-whisper
+numpy
+imageio-ffmpeg
+sentence-transformers
+faiss-cpu

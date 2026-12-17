@@ -1,0 +1,91 @@
+{
+  "document_id": "X1_wiki_copy.docx",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 100.0,
+    "ai_generated_probability": 42.9
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "reference": "supply_chain_management.txt",
+      "similarity_score": 1.0,
+      "confidence": "HIGH",
+      "query_passage": "Mentzer et al. consider it worthy of note that the final consumer was included within these early definitions.[13]: 2  Supply chain management was then further defined as the integration of supply chain activities through improved supply chain relationships to achieve a competitive advantage.[12] In the late 1990s, \"supply chain management\" (SCM) rose to prominence, and operations managers began to use it in their titles with increasing regularity.[14][15][16] A supply chain, as opposed to supply chain management, is a set of firms who move materials \"forward\",[17] or a set of organizations, directly linked by one or more upstream and downstream flows of products, services, finances, or information from a source to a customer.",
+      "reference_passage": "Mentzer et al. consider it worthy of note that the final consumer was included within these early definitions.[13]: 2  Supply chain management was then further defined as the integration of supply chain activities through improved supply chain relationships to achieve a competitive advantage.[12] In the late 1990s, \"supply chain management\" (SCM) rose to prominence, and operations managers began to use it in their titles with increasing regularity.[14][15][16] A supply chain, as opposed to supply chain management, is a set of firms who move materials \"forward\",[17] or a set of organizations, directly linked by one or more upstream and downstream flows of products, services, finances, or information from a source to a customer.",
+      "location": {
+        "query": "chunk 4"
+      },
+      "best_matching_lines": {
+        "query_sentence": "consider it worthy of note that the final consumer was included within these early definitions.[13]: 2  Supply chain management was then further defined as the integration of supply chain activities through improved supply chain relationships to achieve a competitive advantage.[12] In the late 1990s, \"supply chain management\" (SCM) rose to prominence, and operations managers began to use it in their titles with increasing regularity.[14][15][16] A supply chain, as opposed to supply chain management, is a set of firms who move materials \"forward\",[17] or a set of organizations, directly linked by one or more upstream and downstream flows of products, services, finances, or information from a source to a customer.",
+        "matched_sentence": "consider it worthy of note that the final consumer was included within these early definitions.[13]: 2  Supply chain management was then further defined as the integration of supply chain activities through improved supply chain relationships to achieve a competitive advantage.[12] In the late 1990s, \"supply chain management\" (SCM) rose to prominence, and operations managers began to use it in their titles with increasing regularity.[14][15][16] A supply chain, as opposed to supply chain management, is a set of firms who move materials \"forward\",[17] or a set of organizations, directly linked by one or more upstream and downstream flows of products, services, finances, or information from a source to a customer.",
+        "sentence_score": 1.0
+      }
+    },
+    {
+      "reference": "supply_chain_management.txt",
+      "similarity_score": 1.0,
+      "confidence": "HIGH",
+      "query_passage": "In commerce, supply chain management (SCM) deals with a system of procurement (purchasing raw materials/components), operations management, logistics and marketing channels, through which raw materials can be developed into finished products and delivered to their end customers.[2][3] A more narrow definition of supply chain management is the \"design, planning, execution, control, and monitoring of supply chain activities with the objective of creating net value, building a competitive infrastructure, leveraging worldwide logistics, synchronising supply with demand and measuring performance globally\".[4][5] This can include the movement and storage of raw materials, work-in-process inventory, finished goods, and end-to-end order fulfilment from the point of origin to the point of consumption.",
+      "reference_passage": "In commerce, supply chain management (SCM) deals with a system of procurement (purchasing raw materials/components), operations management, logistics and marketing channels, through which raw materials can be developed into finished products and delivered to their end customers.[2][3] A more narrow definition of supply chain management is the \"design, planning, execution, control, and monitoring of supply chain activities with the objective of creating net value, building a competitive infrastructure, leveraging worldwide logistics, synchronising supply with demand and measuring performance globally\".[4][5] This can include the movement and storage of raw materials, work-in-process inventory, finished goods, and end-to-end order fulfilment from the point of origin to the point of consumption.",
+      "location": {
+        "query": "chunk 0"
+      },
+      "best_matching_lines": {
+        "query_sentence": "In commerce, supply chain management (SCM) deals with a system of procurement (purchasing raw materials/components), operations management, logistics and marketing channels, through which raw materials can be developed into finished products and delivered to their end customers.[2][3] A more narrow definition of supply chain management is the \"design, planning, execution, control, and monitoring of supply chain activities with the objective of creating net value, building a competitive infrastructure, leveraging worldwide logistics, synchronising supply with demand and measuring performance globally\".[4][5] This can include the movement and storage of raw materials, work-in-process inventory, finished goods, and end-to-end order fulfilment from the point of origin to the point of consumption.",
+        "matched_sentence": "In commerce, supply chain management (SCM) deals with a system of procurement (purchasing raw materials/components), operations management, logistics and marketing channels, through which raw materials can be developed into finished products and delivered to their end customers.[2][3] A more narrow definition of supply chain management is the \"design, planning, execution, control, and monitoring of supply chain activities with the objective of creating net value, building a competitive infrastructure, leveraging worldwide logistics, synchronising supply with demand and measuring performance globally\".[4][5] This can include the movement and storage of raw materials, work-in-process inventory, finished goods, and end-to-end order fulfilment from the point of origin to the point of consumption.",
+        "sentence_score": 1.0
+      }
+    },
+    {
+      "reference": "supply_chain_management.txt",
+      "similarity_score": 1.0,
+      "confidence": "HIGH",
+      "query_passage": "Some suggest that the \"people dimension\" of SCM, ethical issues, internal integration, transparency/visibility, and human capital or talent management are topics that have been underrepresented on the research agenda.[10] Supply chain management, techniques with the aim of coordinating all parts of SC, from supplying raw materials to delivering and/or resumption of products, tries to minimize total costs with respect to existing conflicts among the chain partners. An example of these conflicts is the interrelation between the sale department desiring to have higher inventory levels to fulfill demands and the warehouse for which lower inventories are desired to reduce holding costs.[11] Origin of the term and definitions",
+      "reference_passage": "Some suggest that the \"people dimension\" of SCM, ethical issues, internal integration, transparency/visibility, and human capital or talent management are topics that have been underrepresented on the research agenda.[10] Supply chain management, techniques with the aim of coordinating all parts of SC, from supplying raw materials to delivering and/or resumption of products, tries to minimize total costs with respect to existing conflicts among the chain partners. An example of these conflicts is the interrelation between the sale department desiring to have higher inventory levels to fulfill demands and the warehouse for which lower inventories are desired to reduce holding costs.[11] Origin of the term and definitions",
+      "location": {
+        "query": "chunk 2"
+      },
+      "best_matching_lines": {
+        "query_sentence": "Some suggest that the \"people dimension\" of SCM, ethical issues, internal integration, transparency/visibility, and human capital or talent management are topics that have been underrepresented on the research agenda.[10] Supply chain management, techniques with the aim of coordinating all parts of SC, from supplying raw materials to delivering and/or resumption of products, tries to minimize total costs with respect to existing conflicts among the chain partners.",
+        "matched_sentence": "Some suggest that the \"people dimension\" of SCM, ethical issues, internal integration, transparency/visibility, and human capital or talent management are topics that have been underrepresented on the research agenda.[10] Supply chain management, techniques with the aim of coordinating all parts of SC, from supplying raw materials to delivering and/or resumption of products, tries to minimize total costs with respect to existing conflicts among the chain partners.",
+        "sentence_score": 1.0
+      }
+    },
+    {
+      "reference": "supply_chain_management.txt",
+      "similarity_score": 1.0,
+      "confidence": "HIGH",
+      "query_passage": "Origin of the term and definitions In 1982, Keith Oliver, a consultant at Booz Allen Hamilton, introduced the term \"supply chain management\" to the public domain in an interview for the Financial Times.[12] In the mid-1990s, the term \"supply chain management\" gained popularity when a flurry of articles and books came out on the subject. Supply chains were originally defined as encompassing all activities associated with the flow and transformation of goods from raw materials through to the end user or final consumer, as well as the associated information flows. Mentzer et al.",
+      "reference_passage": "Origin of the term and definitions In 1982, Keith Oliver, a consultant at Booz Allen Hamilton, introduced the term \"supply chain management\" to the public domain in an interview for the Financial Times.[12] In the mid-1990s, the term \"supply chain management\" gained popularity when a flurry of articles and books came out on the subject. Supply chains were originally defined as encompassing all activities associated with the flow and transformation of goods from raw materials through to the end user or final consumer, as well as the associated information flows. Mentzer et al.",
+      "location": {
+        "query": "chunk 3"
+      },
+      "best_matching_lines": {
+        "query_sentence": "Origin of the term and definitions In 1982, Keith Oliver, a consultant at Booz Allen Hamilton, introduced the term \"supply chain management\" to the public domain in an interview for the Financial Times.[12] In the mid-1990s, the term \"supply chain management\" gained popularity when a flurry of articles and books came out on the subject.",
+        "matched_sentence": "Origin of the term and definitions In 1982, Keith Oliver, a consultant at Booz Allen Hamilton, introduced the term \"supply chain management\" to the public domain in an interview for the Financial Times.[12] In the mid-1990s, the term \"supply chain management\" gained popularity when a flurry of articles and books came out on the subject.",
+        "sentence_score": 1.0
+      }
+    },
+    {
+      "reference": "supply_chain_management.txt",
+      "similarity_score": 1.0,
+      "confidence": "HIGH",
+      "query_passage": "Interconnected, interrelated or interlinked networks, channels and node businesses combine in the provision of products and services required by end customers in a supply chain.[6] SCM is the broad range of activities required to plan, control and execute a product's flow from materials to production to distribution in the most economical way possible. SCM encompasses the integrated planning and execution of processes required to optimize the flow of materials, information and capital in functions that broadly include demand planning, sourcing, production, inventory management and logistics—or storage and transportation.[7] Supply chain management strives for an integrated, multidisciplinary, multi-method approach.[8] Research in supply chain management focuses on topics such as resilience, sustainability, and risk management,[9] among others.",
+      "reference_passage": "Interconnected, interrelated or interlinked networks, channels and node businesses combine in the provision of products and services required by end customers in a supply chain.[6] SCM is the broad range of activities required to plan, control and execute a product's flow from materials to production to distribution in the most economical way possible. SCM encompasses the integrated planning and execution of processes required to optimize the flow of materials, information and capital in functions that broadly include demand planning, sourcing, production, inventory management and logistics—or storage and transportation.[7] Supply chain management strives for an integrated, multidisciplinary, multi-method approach.[8] Research in supply chain management focuses on topics such as resilience, sustainability, and risk management,[9] among others.",
+      "location": {
+        "query": "chunk 1"
+      },
+      "best_matching_lines": {
+        "query_sentence": "Interconnected, interrelated or interlinked networks, channels and node businesses combine in the provision of products and services required by end customers in a supply chain.[6] SCM is the broad range of activities required to plan, control and execute a product's flow from materials to production to distribution in the most economical way possible.",
+        "matched_sentence": "Interconnected, interrelated or interlinked networks, channels and node businesses combine in the provision of products and services required by end customers in a supply chain.[6] SCM is the broad range of activities required to plan, control and execute a product's flow from materials to production to distribution in the most economical way possible.",
+        "sentence_score": 1.0
+      }
+    }
+  ],
+  "explanations": "5 passage(s) resemble reference text(s): supply_chain_management.txt. External match 100.0%. AI-content estimate 42.9% (heuristic, noisy on short or formal text; supporting signal only)."
+}

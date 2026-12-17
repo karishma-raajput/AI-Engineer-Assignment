@@ -1,0 +1,30 @@
+This article is about the science and practice of Pharmacy. For community pharmacies, see Pharmacy (shop). For health care providers, see Pharmacist.
+
+Pharmacy is the science and practice of dispensing, preparing, reviewing safety and efficacy, monitoring, discovering, producing, and consulting about medications, aiming to ensure the safe, effective, and affordable use of medicines. It is an interdisciplinary science as it links health sciences, pharmaceutical sciences, and natural sciences with the humanities. The professional practice is clinically oriented, with most drugs now being manufactured by pharmaceutical industries and prescribed in the medical setting. Based on the setting, pharmacy practice is either classified as community or institutional pharmacy. Providing direct patient care is considered clinical pharmacy, mainly practiced in institutions like hospitals, long-term care facilities, hospice, ambulatory clinics, or psychiatric hospitals.[1] However, more clinical applications are becoming important in the community setting to combat barriers to accessing healthcare (e.g., immunizations, point of care testing, oral contraceptive prescribing, administering injectable therapies, suggesting OTC products, or prescribing under Physician backed protocols).
+
+The scope of pharmacy practice includes more traditional roles such as dispensing and compounding of medications based on compendiums, like the USP. It also includes more modern services related to health care including clinical services involving medical guideline appropriateness, reviewing medications for safety and efficacy, and providing drug information with patient counselling. Pharmacists, therefore, are considered the experts on drug therapy and are the primary health professionals who optimize the use of medication for the benefit of the patient.
+
+In some jurisdictions, such as Colorado[2], Canada, and Australia, pharmacists have more liberties to prescribe or adapt/manage prescriptions.[3][4]
+
+An establishment in which pharmacy (in the first sense) is practiced is called a pharmacy (this term is more common in the United States) or chemists (which is more common in Great Britain, though pharmacy is also used).[citation needed ] In the United States and Canada, drugstores commonly sell medicines, as well as miscellaneous items such as confectionery, cosmetics, office supplies, toys, hair care products and magazines, and occasionally refreshments and groceries.
+
+In its investigation of herbal and chemical ingredients, the work of the apothecary may be regarded as a precursor of the modern sciences of chemistry and pharmacology, prior to the formulation of the scientific method.[citation needed ]
+
+Disciplines
+
+Pharmacy, Tacuinum sanitatis casanatensis (14th century)
+The field of pharmacy can generally be divided into various disciplines:
+
+Pharmacy Practice (pharmacist)
+Pharmaceutics (drug development, drug discovery) and Computational Pharmaceutics
+Medicinal Chemistry (drug design) and Pharmacognosy
+Pharmacology (includes pharmacokinetics and pharmacodynamics)
+Pharmacoinformatics
+Pharmacogenomics
+The boundaries between these disciplines and with other sciences, such as biochemistry, are not always clear-cut. Often, collaborative teams from various disciplines (pharmacists and other scientists) work together toward the introduction of new therapeutics and methods for patient care. However, pharmacy is not a basic or biomedical science in its typical form. Medicinal chemistry is also a distinct branch of synthetic chemistry combining pharmacology, organic chemistry, and chemical biology.
+
+Pharmacology is sometimes considered the fourth discipline of pharmacy. Although knowledge of pharmacology is essential to the study of pharmacy, both disciplines are distinct. Those who wish to practice both pharmacy (patient-oriented) and pharmacology (a biomedical science requiring the scientific method) receive separate training and degrees unique to either discipline.
+
+Pharmacoinformatics is considered another new discipline, for systematic drug discovery and development with efficiency and safety.
+
+Pharmacogenomics is the study of genetic-linked variants that effect patient clinical responses, allergies, and metabolism of drugs

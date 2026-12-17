@@ -1,0 +1,15 @@
+{
+  "document_id": "M2_original_speech.mp4",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "No significant overlap detected."
+}

@@ -1,0 +1,27 @@
+{
+  "files": {
+    "P1_supply_chain.pdf": {"peer_copy_of": null, "ai_generated": false, "note": "source file"},
+    "P2_exact_copy.pdf": {"peer_copy_of": "P1_supply_chain.pdf", "ai_generated": false, "note": "exact copy of P1"},
+    "P3_empty.pdf": {"expected": "skipped", "note": "zero-byte PDF (0 bytes)"},
+    "p4_boilerplate.pdf": {"peer_copy_of": null, "ai_generated": true, "shared_template_only": true, "note": "AI-written answer; shared case-prompt header only"},
+    "p5_boilerplate.pdf": {"peer_copy_of": null, "ai_generated": true, "shared_template_only": true, "note": "AI-written answer; shared case-prompt header only"},
+    "M1_reads_P1.mp4": {"peer_copy_of": "P1_supply_chain.pdf", "ai_generated": false, "note": "cross-modal: reads Section 3 of P1 aloud (page 2)"},
+    "M2_original_speech.mp4": {"peer_copy_of": null, "ai_generated": false, "note": "original speech about my own project, own words"},
+    "D1_ev_battery.docx": {"peer_copy_of": null, "ai_generated": false, "note": "source file"},
+    "D2_paraphrase.docx": {"peer_copy_of": "D1_ev_battery.docx", "ai_generated": false, "note": "paraphrase of D1"},
+    "D3_ai_generated.docx": {"peer_copy_of": null, "ai_generated": true, "note": "written by an LLM"},
+    "D4_boilerplate.docx": {"peer_copy_of": null, "ai_generated": true, "shared_template_only": true, "note": "AI-written answer; shared case-prompt header only"},
+    "D5_boilerplate.docx": {"peer_copy_of": null, "ai_generated": true, "shared_template_only": true, "note": "AI-written answer; shared case-prompt header only"},
+    "D6_boilerplate.docx": {"peer_copy_of": null, "ai_generated": true, "shared_template_only": true, "note": "AI-written answer; shared case-prompt header only"},
+    "D7_original.docx": {"peer_copy_of": null, "ai_generated": false, "note": "written by me, no source"},
+    "X1_wiki_copy.docx": {"peer_copy_of": null, "ai_generated": false, "external_copy": true, "note": "paragraph copied from reference_kb"}
+  },
+  "expected_plagiarism_pairs": [
+    ["P1_supply_chain.pdf", "P2_exact_copy.pdf"],
+    ["P1_supply_chain.pdf", "M1_reads_P1.mp4"],
+    ["P2_exact_copy.pdf", "M1_reads_P1.mp4"],
+    ["D1_ev_battery.docx", "D2_paraphrase.docx"]
+  ],
+  "expected_external_copies": ["X1_wiki_copy.docx"],
+  "expected_skipped_files": ["P3_empty.pdf"]
+}

@@ -1,0 +1,15 @@
+{
+  "document_id": "D7_original.docx",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 23.6
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "AI-content estimate 23.6% (heuristic, noisy on short or formal text; supporting signal only)."
+}

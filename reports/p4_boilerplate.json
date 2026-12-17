@@ -1,0 +1,15 @@
+{
+  "document_id": "p4_boilerplate.pdf",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 31.6
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "explanations": "1 chunk(s) shared with 3+ other files were treated as common template and excluded from scoring. AI-content estimate 31.6% (heuristic, noisy on short or formal text; supporting signal only)."
+}

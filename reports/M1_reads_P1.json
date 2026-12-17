@@ -1,0 +1,48 @@
+{
+  "document_id": "M1_reads_P1.mp4",
+  "status": "ok",
+  "warning": null,
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 33.3,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 31.3
+  },
+  "peer_matches": [],
+  "multimodal_matches": [
+    {
+      "matched_file": "P2_exact_copy.pdf",
+      "similarity_score": 0.713,
+      "confidence": "MEDIUM",
+      "query_passage": "Because of this delay, they cannot re-road orders or adjust production schedules in time. A shared dashboard that tracks every purchase order from factory dispassion to warehouse, arrival would give the team in early warnings.",
+      "matched_passage": "because of the delay they cannot root or does or adjust production schedule in time I share dashboard that tracks every purchase order from factory dispatch to wear house arrival would give that team in early warning of five days what allowed planners to protect the most profitable product lines. 4. Inventory management: Warehouse is currently hold about ninety days for stock, which is far above the our industry norms of 45 days. excess stock ties up working capitals and increase and how to during festival month the cause is for Casting method that used a flat instead of regional demand stitching to a monthly forecast that accounts for holidays and promotional world cut access talk while improvement availability 5.",
+      "location": {
+        "query": "00:00:12 - 00:00:29",
+        "matched": "page 2"
+      },
+      "best_matching_lines": {
+        "query_sentence": "A shared dashboard that tracks every purchase order from factory dispassion to warehouse, arrival would give the team in early warnings.",
+        "matched_sentence": "because of the delay they cannot root or does or adjust production schedule in time I share dashboard that tracks every purchase order from factory dispatch to wear house arrival would give that team in early warning of five days what allowed planners to protect the most profitable product lines.",
+        "sentence_score": 0.746
+      }
+    },
+    {
+      "matched_file": "P1_supply_chain.pdf",
+      "similarity_score": 0.713,
+      "confidence": "MEDIUM",
+      "query_passage": "Because of this delay, they cannot re-road orders or adjust production schedules in time. A shared dashboard that tracks every purchase order from factory dispassion to warehouse, arrival would give the team in early warnings.",
+      "matched_passage": "because of the delay they cannot root or does or adjust production schedule in time I share dashboard that tracks every purchase order from factory dispatch to wear house arrival would give that team in early warning of five days what allowed planners to protect the most profitable product lines. 4. Inventory management: Warehouse is currently hold about ninety days for stock, which is far above the our industry norms of 45 days. excess stock ties up working capitals and increase and how to during festival month the cause is for Casting method that used a flat instead of regional demand stitching to a monthly forecast that accounts for holidays and promotional world cut access talk while improvement availability 5.",
+      "location": {
+        "query": "00:00:12 - 00:00:29",
+        "matched": "page 2"
+      },
+      "best_matching_lines": {
+        "query_sentence": "A shared dashboard that tracks every purchase order from factory dispassion to warehouse, arrival would give the team in early warnings.",
+        "matched_sentence": "because of the delay they cannot root or does or adjust production schedule in time I share dashboard that tracks every purchase order from factory dispatch to wear house arrival would give that team in early warning of five days what allowed planners to protect the most profitable product lines.",
+        "sentence_score": 0.746
+      }
+    }
+  ],
+  "external_matches": [],
+  "explanations": "2 passage match(es) with P1_supply_chain.pdf, P2_exact_copy.pdf (0 HIGH, rest MEDIUM). Peer similarity 33.3% of non-template chunks. AI-content estimate 31.3% (heuristic, noisy on short or formal text; supporting signal only)."
+}
